@@ -111,22 +111,19 @@ A learning project focused on understanding web application security and penetra
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=SamehAbobakr&show_icons=true&theme=github_dark&hide_border=true" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=SamehAbobakr&show_icons=true&theme=github_dark&hide_border=true&count_private=true" width="49%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamehAbobakr&layout=compact&theme=github_dark&hide_border=true" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamehAbobakr&layout=compact&theme=github_dark&hide_border=true" width="49%" />
 
-<br/>
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=SamehAbobakr&theme=github-dark-blue&hide_border=true" width="90%" />
 
-</div>
+<br/>
 
----
-
-<div align="center">
-
-### Always Learning. Always Building. Always Improving.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,100:0f172a&height=100&section=footer" width="100%" />
+<a href="https://github.com/SamehAbobakr">
+  <img src="https://img.shields.io/badge/GitHub-SamehAbobakr-181717?style=for-the-badge&logo=github" />
+</a>
 
 </div>
+
