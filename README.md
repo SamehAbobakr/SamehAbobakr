@@ -111,9 +111,6 @@ A learning project focused on understanding web application security and penetra
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=SamehAbobakr&show_icons=true&theme=github_dark&hide_border=true&count_private=true" width="49%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamehAbobakr&layout=compact&theme=github_dark&hide_border=true" width="49%" />
 
 <br/><br/>
 
