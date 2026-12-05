@@ -23,12 +23,12 @@ I'm a cybersecurity learner interested in penetration testing and web applicatio
 
 Currently developing my technical skills through hands-on labs, practical projects, and continuous learning.
 
-- 🔐 Focused on Cybersecurity & Penetration Testing.
-- 🌐 Exploring Web Application Security.
-- 🐧 Practicing Linux and Networking.
-- 🐍 Learning Python for automation and security tasks.
-- 🧪 Practicing in authorized cybersecurity labs.
-- 📚 Documenting my learning journey and projects.
+-  Focused on Cybersecurity & Penetration Testing.
+-  Exploring Web Application Security.
+-  Practicing Linux and Networking.
+-  Learning Python for automation and security tasks.
+-  Practicing in authorized cybersecurity labs.
+-  Documenting my learning journey and projects.
 
 ## Areas of Interest
 
@@ -76,19 +76,19 @@ Currently developing my technical skills through hands-on labs, practical projec
 
 ## Featured Projects
 
-### 🌱 Agricultural Engineering Platform
+###  Agricultural Engineering Platform
 
 An educational platform providing agricultural engineering learning resources.
 
 [View Repository](https://github.com/SamehAbobakr/Agricultural-Engineering-platform)
 
-### 💻 Personal Portfolio
+###  Personal Portfolio
 
 My personal portfolio showcasing my projects and technical journey.
 
 [View Repository](https://github.com/SamehAbobakr/Sameh-Portfolio)
 
-### 🔎 Web Pentesting Journey
+###  Web Pentesting Journey
 
 A learning project focused on understanding web application security and penetration testing.
 
